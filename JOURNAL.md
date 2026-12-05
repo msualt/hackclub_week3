@@ -69,7 +69,7 @@ Digikey cart (why is digikey so expensive?)
 Aliexpress cart
 
 ![image](https://halflife.hackclub-assets.com/sessions/xqXDYYkdc2oEkBgBg4B2Gs6dI1G7lBEG/ac615a79302e9b7791ab7371b5dcbf15e76e7ce30141418857901fd3bb507367.png)
-JLCPCB cart. I chose black  because I thought it would look cool.
+JLCPCB cart. I chose black  because I thought it would look cool. 
 
 ![image](https://halflife.hackclub-assets.com/sessions/xqXDYYkdc2oEkBgBg4B2Gs6dI1G7lBEG/2603a8c0fa9c9d395e7cffb299784e86e74369dc43ccd07fd7ef5f04fcc2f53b.png)
 Almost forgot, using these test points I'm going to use pogo pins to upload the firmware
